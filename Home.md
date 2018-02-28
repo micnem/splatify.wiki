@@ -2,15 +2,13 @@ Welcome to the splatify wiki!
 
 We are looking for the best way/s to synthesise two tastes in music. 
 
-
+* = step complete
 Method 1
 
-1. Retrieve top artists user 1(lastFM)
-***
-
+1. Retrieve top artists user 1(lastFM)*
 2. Retrieve related artists of all top artists 
-3. Retrieve top artists user 2
-4. Retrieve related artists
+3. Retrieve top artists user 2*
+4. Retrieve related artists*
 5. Create middle list of all related artists
 6. Compare lists
 7. Play common artists
