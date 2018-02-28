@@ -3,6 +3,11 @@ Welcome to the splatify wiki!
 We are looking for the best way/s to synthesise two tastes in music. 
 
 * = step complete
+
+
+***
+
+
 Method 1
 
 1. Retrieve top artists user 1(lastFM)*
